@@ -49,6 +49,6 @@ jupyter notebook notebooks/churn_analysis.ipynb
 > To be updated after analysis completion.
 
 ## 👤 Author
-**Lakshmi Sahitya Mulumudi**  
+**Swati Kumari**  
 Data & Business Analyst | SQL • Python • Tableau • Power BI  
 [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) | [GitHub](https://github.com/YOUR_USERNAME)
