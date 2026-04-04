@@ -34,8 +34,11 @@ telecom-churn-analysis/
 - Subscriber activation and churn trends over time
 - Predictive modeling using Logistic Regression and Random Forest
 
-## Tableau Dashboard
-> Dashboard screenshot will be added after completion.
+## Visualizations
+![Churn by Contract](visuals/churn_by_contract.png)
+![Churn by Tenure](visuals/churn_by_tenure.png)
+![Monthly Charges](visuals/monthly_charges_churn.png)
+![Feature Importance](visuals/feature_importance.png)
 
 ## How to Run
 ```bash
