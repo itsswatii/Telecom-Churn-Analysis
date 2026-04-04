@@ -1,7 +1,7 @@
 # Telecom Customer Churn & Subscriber Lifecycle Analysis
 
 ## Problem Statement
-Telecom companies lose significant revenue due to customer churn. This project analyzes subscriber lifecycle data to identify key churn drivers — including tenure, plan type, billing method, and service usage — and builds a predictive model to flag at-risk customers.
+Telecom companies lose significant revenue due to customer churn. This project analyzes subscriber lifecycle data to identify key churn drivers including tenure, plan type, billing method, and service usage and builds a predictive model to flag at risk customers.
 
 ## Tools & Technologies
 - **Python** (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
