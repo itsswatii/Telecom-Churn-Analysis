@@ -1,9 +1,9 @@
-# Telecom Customer Churn & Subscriber Lifecycle Analysis
+# 📊 Telecom Customer Churn & Subscriber Lifecycle Analysis
 
 ## 🔍 Problem Statement
 Telecom companies lose significant revenue due to customer churn. This project analyzes subscriber lifecycle data to identify key churn drivers — including tenure, plan type, billing method, and service usage — and builds a predictive model to flag at-risk customers.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 - **Python** (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
 - **SQL** (SQLite for querying and aggregating subscriber data)
 - **Tableau** (Interactive churn dashboard)
@@ -28,7 +28,7 @@ telecom-churn-analysis/
 └── README.md
 ```
 
-##  Key Analysis Areas
+## 📌 Key Analysis Areas
 - Churn rate by tenure, contract type, and payment method
 - ARPU (Average Revenue Per User) segmentation
 - Subscriber activation and churn trends over time
@@ -37,7 +37,7 @@ telecom-churn-analysis/
 ## 📈 Tableau Dashboard
 > Dashboard screenshot will be added after completion.
 
-## How to Run
+## 🚀 How to Run
 ```bash
 git clone https://github.com/YOUR_USERNAME/telecom-churn-analysis.git
 cd telecom-churn-analysis
@@ -49,6 +49,6 @@ jupyter notebook notebooks/churn_analysis.ipynb
 > To be updated after analysis completion.
 
 ## 👤 Author
-**Swati Kumari**  
+**Lakshmi Sahitya Mulumudi**  
 Data & Business Analyst | SQL • Python • Tableau • Power BI  
 [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) | [GitHub](https://github.com/YOUR_USERNAME)
