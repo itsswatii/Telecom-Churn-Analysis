@@ -1,9 +1,9 @@
-# 📊 Telecom Customer Churn & Subscriber Lifecycle Analysis
+# Telecom Customer Churn & Subscriber Lifecycle Analysis
 
-## 🔍 Problem Statement
+## Problem Statement
 Telecom companies lose significant revenue due to customer churn. This project analyzes subscriber lifecycle data to identify key churn drivers — including tenure, plan type, billing method, and service usage — and builds a predictive model to flag at-risk customers.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 - **Python** (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
 - **SQL** (SQLite for querying and aggregating subscriber data)
 - **Tableau** (Interactive churn dashboard)
@@ -28,16 +28,16 @@ telecom-churn-analysis/
 └── README.md
 ```
 
-## 📌 Key Analysis Areas
+## Key Analysis Areas
 - Churn rate by tenure, contract type, and payment method
 - ARPU (Average Revenue Per User) segmentation
 - Subscriber activation and churn trends over time
 - Predictive modeling using Logistic Regression and Random Forest
 
-## 📈 Tableau Dashboard
+## Tableau Dashboard
 > Dashboard screenshot will be added after completion.
 
-## 🚀 How to Run
+## How to Run
 ```bash
 git clone https://github.com/YOUR_USERNAME/telecom-churn-analysis.git
 cd telecom-churn-analysis
@@ -45,8 +45,13 @@ pip install -r requirements.txt
 jupyter notebook notebooks/churn_analysis.ipynb
 ```
 
-## 📊 Results & Insights
-> To be updated after analysis completion.
+## Results & Insights
+- **Overall Churn Rate:** 26.58%
+- **Churned customers** had 2x shorter tenure (18 months vs 38 months) compared to retained customers
+- **Churned customers** paid 21% higher monthly charges ($74.44 vs $61.31)
+- **Logistic Regression:** 79% accuracy, ROC-AUC: 0.83
+- **Random Forest:** 79% accuracy, ROC-AUC: 0.81
+- Month-to-month contract customers showed significantly higher churn compared to long-term contracts
 
 ## 👤 Author
 **Swati Kumari**  
